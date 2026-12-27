@@ -1,14 +1,14 @@
 # Sneha Bankapalli
 
-Senior Data Engineer · Austin, Texas
+Senior Data Engineer
 
-I started in banking, reconciling daily transactions. Later I worked on network events and healthcare records. Today I modernize credit card pipelines at SoFi. The question I keep coming back to is simple. If two reports have the same total, how do I know they agree on every transaction?
+I started in banking, reconciling daily transactions. Later I worked on network events and healthcare records. Today I modernize credit card pipelines. The question I keep coming back to is simple. If two reports have the same total, how do I know they agree on every transaction?
 
 [Portfolio](https://snehabankapalli.github.io/) · [Résumé](https://snehabankapalli.github.io/resume/) · [Research lab](https://snehabankapalli.github.io/#case-studies) · [LinkedIn](https://www.linkedin.com/in/sneha-bnkp/)
 
 ## What I work on
 
-At SoFi, I cut a financial batch run from 24 hours to 4 by changing how EMR Serverless and Snowflake handle incremental data. At Optum, I built pipelines for more than 50 million patient records and worked on validation and lineage for healthcare reporting.
+In fintech, I cut a financial batch run from 24 hours to 4 by changing how EMR Serverless and Snowflake handle incremental data. In healthcare, I built pipelines for more than 50 million patient records and worked on validation and lineage for healthcare reporting.
 
 ## Public projects
 
