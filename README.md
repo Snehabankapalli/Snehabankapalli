@@ -1,10 +1,8 @@
-# Sneha Bankapalli
-
-Senior Data Engineer
+# Senior Data Engineer
 
 I started in banking, reconciling daily transactions. Later I worked on network events and healthcare records. Today I modernize credit card pipelines. The question I keep coming back to is simple. If two reports have the same total, how do I know they agree on every transaction?
 
-[Portfolio](https://snehabankapalli.github.io/) · [Résumé](https://snehabankapalli.github.io/resume/) · [Research lab](https://snehabankapalli.github.io/#case-studies) · [LinkedIn](https://www.linkedin.com/in/sneha-bnkp/)
+[Portfolio](https://snehabankapalli.github.io/) · [Résumé](https://snehabankapalli.github.io/resume/) · [Research lab](https://snehabankapalli.github.io/#case-studies)
 
 ## What I work on
 
@@ -31,4 +29,4 @@ I swapped two payments between synthetic claims. The count and total still match
 
 ## Background
 
-M.S. Information Technology, Valparaiso University · Microsoft Azure Data Engineer (DP-203) · Azure Fundamentals (AZ-900) · Six Sigma · ITIL
+M.S. Information Technology · Microsoft Azure Data Engineer (DP-203) · Azure Fundamentals (AZ-900) · Six Sigma · ITIL
